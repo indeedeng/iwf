@@ -14,6 +14,8 @@
 Indeed Workflow Framework(iWF) is a coding framework with service to streamlines workflows that involve waiting on external events, handling timeouts, 
 and persisting state over long durations. With iWF, developers can build scalable, maintainable workflows that adapt to real-time events and integrate seamlessly with external systems. 
 
+For contributors: you are welcome to contribute to [SuperDurable Dex](https://github.com/superdurable/dex) -- the fork of iWF by the creator. 
+
 ## What Makes iWF Unique 
 * **Workflow-As-Code** uses native code to define everything: branching, looping, parallel threads, variables, schema etc.
 * **Structured Programming** provides well-orginized structure to maintain workflow that is natural and easy to read.
